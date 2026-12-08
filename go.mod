@@ -6,7 +6,7 @@ require (
 	github.com/lestrrat-go/option/v3 v3.0.0-alpha1
 	github.com/quic-go/quic-go v0.65.0
 	github.com/stretchr/testify v1.12.1
-	golang.org/x/crypto v0.59.0
+	golang.org/x/crypto v0.60.0
 	golang.org/x/net v0.63.0
 )
 
