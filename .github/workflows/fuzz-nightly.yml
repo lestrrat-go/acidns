@@ -35,7 +35,8 @@ jobs:
       - name: Install Go
         uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
-          go-version-file: go.mod
+          # Go 1.26.12 fixes a race when the fuzz deadline expires (golang/go#75804).
+          go-version: '1.26.12'
           cache: false
 
       - name: Run ${{ matrix.target.name }} (${{ matrix.target.pkg }})
